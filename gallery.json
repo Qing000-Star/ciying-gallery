@@ -1,19 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T16:22:19.989Z",
+  "updatedAt": "2026-12-28T16:23:53.043Z",
   "entries": [
-    {
-      "id": "share-20261229-002216-da4219a5",
-      "title": "词影测试样本",
-      "artist": "词影",
-      "durationSec": 4,
-      "durationLabel": "0:04",
-      "dateLabel": "2026.12.29",
-      "addedAt": "2026-12-28T16:22:19.989Z",
-      "createdAt": "2026-12-28T16:22:16.805Z",
-      "page": "s/share-20261229-002216-da4219a5/",
-      "cover": "s/share-20261229-002216-da4219a5/cover.jpg"
-    },
     {
       "id": "share-20261228-235414-71dbe3b2",
       "title": "小星星",
