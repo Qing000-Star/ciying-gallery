@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#e7e3d1" />
+  <meta name="color-scheme" content="light" />
+  <meta name="description" content="词影 · 歌词影片永久放映室。关掉录制电脑也可以打开每一次保存下来的歌词影片。" />
+  <title>词影 · 永久放映室</title>
+  <style>
+    :root { color-scheme:light; --ink:#10261f; --muted:#5c7167; --paper:#e7e3d1; --card:#f5f0e1; --red:#c63c29; --line:rgba(16,38,31,.17); }
+    * { box-sizing:border-box; }
+    html { background:var(--paper); }
+    body { margin:0; color:var(--ink); background:radial-gradient(ellipse at 86% 10%,rgba(207,117,116,.34),transparent 46%),radial-gradient(ellipse at 8% 22%,rgba(152,188,172,.38),transparent 44%),var(--paper); font-family:"Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",sans-serif; min-height:100vh; }
+    a { color:inherit; }
+    .g-wrap { width:min(1120px,calc(100% - 48px)); margin:0 auto; }
+    .g-top { display:flex; align-items:center; justify-content:space-between; gap:18px; padding:28px 0 16px; border-bottom:1px solid var(--line); }
+    .g-brand { display:flex; align-items:center; gap:14px; text-decoration:none; }
+    .g-seal { width:52px; height:60px; display:grid; place-items:center; background:var(--red); color:#fff7e9; border-radius:4px; font-family:"KaiTi","STKaiti",serif; font-size:11px; line-height:1.15; box-shadow:inset 0 0 0 1px rgba(255,255,255,.22); }
+    .g-brand b { display:block; font-family:"Songti SC","STSong","Source Han Serif SC",serif; font-size:21px; letter-spacing:.05em; }
+    .g-brand small { display:block; margin-top:3px; color:var(--muted); font-size:10px; letter-spacing:.16em; }
+    .g-meta { margin:0; color:var(--muted); text-align:right; font-size:11px; letter-spacing:.08em; line-height:1.7; }
+    .g-hero { padding:74px 0 52px; max-width:900px; }
+    .g-hero .g-kicker { margin:0 0 18px; color:var(--red); font-size:11px; font-weight:700; letter-spacing:.2em; }
+    .g-hero h1 { margin:0 0 24px; font-family:"Songti SC","STSong","Source Han Serif SC","SimSun",serif; font-weight:700; font-size:clamp(46px,8.4vw,100px); line-height:1.07; letter-spacing:-.045em; }
+    .g-hero h1 em { color:var(--red); font-style:normal; }
+    .g-hero > p:last-child { max-width:560px; margin:0; color:var(--muted); font-size:14px; line-height:1.9; }
+    .g-list-head { display:flex; justify-content:space-between; gap:16px; align-items:baseline; border-top:2px solid var(--ink); padding:15px 0 20px; font-size:11px; letter-spacing:.12em; }
+    .g-list-head span:last-child { color:var(--muted); }
+    .g-list { display:grid; gap:16px; padding-bottom:64px; }
+    .g-card { display:grid; grid-template-columns:170px minmax(0,1fr); gap:0; background:rgba(248,244,232,.7); border:1px solid var(--line); box-shadow:8px 8px 0 rgba(16,38,31,.08); }
+    .g-cover { display:block; aspect-ratio:1; background:#20231f; overflow:hidden; }
+    .g-cover img { width:100%; height:100%; display:block; object-fit:cover; }
+    .g-fallback { width:100%; height:100%; display:grid; place-items:center; color:#c7aa8c; font-family:"KaiTi","STKaiti",serif; font-size:28px; }
+    .g-body { min-width:0; padding:20px 24px 18px; }
+    .g-kicker { margin:0 0 8px; color:var(--red); font-size:10px; font-weight:700; letter-spacing:.16em; }
+    .g-body h2 { margin:0 0 8px; font-family:"Songti SC","STSong","Source Han Serif SC","SimSun",serif; font-size:clamp(25px,3.8vw,38px); line-height:1.25; letter-spacing:-.025em; }
+    .g-body h2 a { text-decoration:none; }
+    .g-body h2 a:hover { color:var(--red); }
+    .g-meta { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:0 0 15px; color:var(--muted); font-size:12px; }
+    .g-meta b { color:var(--ink); }
+    .g-meta i { font-style:normal; color:var(--red); }
+    .g-desc { margin:0 0 18px; color:var(--muted); font-size:12px; line-height:1.7; }
+    .g-open { display:inline-flex; align-items:center; gap:8px; border-bottom:1px solid var(--ink); padding-bottom:3px; text-decoration:none; font-size:12px; font-weight:700; letter-spacing:.05em; }
+    .g-open span { color:var(--red); }
+    .g-empty { padding:46px 26px; border:1px dashed var(--line); color:var(--muted); text-align:center; line-height:1.9; }
+    .g-foot { display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap; border-top:1px solid var(--line); padding:18px 0 36px; color:var(--muted); font-size:11px; line-height:1.8; }
+    @media (max-width:680px) {
+      .g-wrap { width:min(100% - 30px,1120px); }
+      .g-top { padding-top:20px; }
+      .g-meta { font-size:10px; }
+      .g-hero { padding:48px 0 38px; }
+      .g-hero > p:last-child { font-size:13px; }
+      .g-card { grid-template-columns:104px minmax(0,1fr); box-shadow:5px 5px 0 rgba(16,38,31,.08); }
+      .g-body { padding:14px 15px 14px; }
+      .g-kicker { font-size:9px; letter-spacing:.08em; }
+      .g-body h2 { font-size:25px; margin-bottom:6px; }
+      .g-meta { gap:5px; font-size:11px; margin-bottom:9px; }
+      .g-desc { display:none; }
+      .g-open { font-size:11px; }
+      .g-empty { padding:34px 16px; font-size:13px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="g-wrap">
+    <header class="g-top">
+      <a class="g-brand" href="./" aria-label="词影永久放映室">
+        <span class="g-seal" aria-hidden="true"><span>词</span><span>影</span></span>
+        <span><b>词影 · 永久放映室</b><small>CIYING SCREENING ROOM</small></span>
+      </a>
+      <p class="g-meta">FOLIA · 歌词影片<br />GITHUB PAGES · 永久收藏</p>
+    </header>
+    <section class="g-hero">
+      <p class="g-kicker">把每一次此刻，留在画面里</p>
+      <h1>关掉电脑，<br /><em>歌还在。</em></h1>
+      <p>这里保存着在 Folia「词影」里录制并发布过的歌词影片。视频、U盘通用版与原声都放在这条永久链接里，手机或电脑在任何网络下都能打开。</p>
+    </section>
+    <section aria-label="已发布影片">
+      <div class="g-list-head"><span>全部影片</span><span>共 1 部</span></div>
+      <div class="g-list"><article class="g-card">
+        <a class="g-cover" href="s/share-20261228-235414-71dbe3b2/" aria-hidden="true" tabindex="-1"><img src="s/share-20261228-235414-71dbe3b2/cover.jpg" alt="" loading="lazy" /></a>
+        <div class="g-body">
+          <p class="g-kicker">FOLIA · 歌词影片</p>
+          <h2><a href="s/share-20261228-235414-71dbe3b2/">小星星</a></h2>
+          <p class="g-meta"><b>儿歌多多</b><i aria-hidden="true">·</i>1:14<i aria-hidden="true">·</i>2026.12.28</p>
+          <p class="g-desc">带声音的歌词动画 · 720P / 480P 通用版 · 原声与 MP3 都可保存。</p>
+          <a class="g-open" href="s/share-20261228-235414-71dbe3b2/">打开放映页 <span aria-hidden="true">↗</span></a>
+        </div>
+      </article></div>
+    </section>
+    <footer class="g-foot">
+      <span>词影 v2.2 · 由 Folia 录制 · GitHub Pages 永久托管</span>
+      <span>最近更新 · 2026.12.28</span>
+    </footer>
+  </div>
+</body>
+</html>

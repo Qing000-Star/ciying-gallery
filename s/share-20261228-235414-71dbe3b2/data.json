@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "id": "share-20261228-235414-71dbe3b2",
+  "title": "小星星",
+  "artist": "儿歌多多",
+  "durationSec": 74.23,
+  "silent": true,
+  "dateLabel": "2026.12.28",
+  "createdAt": "2026-12-28T15:54:14.298Z",
+  "folderName": "小星星 · 歌词 MV 20261228-235253",
+  "masterFile": "小星星 · 1080P.mp4",
+  "coverFile": "cover.jpg",
+  "audioFile": "audio.m4a",
+  "audioBytes": 1796480,
+  "portable": {
+    "label": "U盘通用版",
+    "file": "video-480p.mp4",
+    "width": 854,
+    "height": 480,
+    "fps": 30,
+    "sizeBytes": 5331363
+  },
+  "audioMp3": {
+    "file": "audio.mp3",
+    "bytes": 1781803
+  },
+  "variants": [
+    {
+      "id": "720p",
+      "label": "720P",
+      "tag": "流畅",
+      "file": "video-720p.mp4",
+      "width": 1280,
+      "height": 720,
+      "sizeBytes": 10247699
+    },
+    {
+      "id": "480p",
+      "label": "480P",
+      "tag": "通用",
+      "file": "video-480p.mp4",
+      "width": 854,
+      "height": 480,
+      "sizeBytes": 5331363
+    }
+  ],
+  "warnings": [],
+  "shareUrl": "https://qing000-star.github.io/ciying-gallery/s/share-20261228-235414-71dbe3b2/",
+  "permanent": true,
+  "publishedAt": "2026-12-28T16:19:40.999Z",
+  "publishPlatform": "github-pages"
+}
