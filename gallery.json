@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T16:23:53.043Z",
+  "updatedAt": "2026-12-28T16:28:03.494Z",
   "entries": [
+    {
+      "id": "share-20261229-002730-3229d052",
+      "title": "小星星",
+      "artist": "儿歌多多",
+      "durationSec": 74.23,
+      "durationLabel": "1:14",
+      "dateLabel": "2026.12.29",
+      "addedAt": "2026-12-28T16:28:03.494Z",
+      "createdAt": "2026-12-28T16:27:30.387Z",
+      "page": "s/share-20261229-002730-3229d052/",
+      "cover": "s/share-20261229-002730-3229d052/cover.jpg"
+    },
     {
       "id": "share-20261228-235414-71dbe3b2",
       "title": "小星星",
