@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "id": "share-20261229-002216-da4219a5",
+  "title": "词影测试样本",
+  "artist": "词影",
+  "durationSec": 4,
+  "silent": true,
+  "dateLabel": "2026.12.29",
+  "createdAt": "2026-12-28T16:22:16.805Z",
+  "folderName": "词影测试样本 · 歌词 MV 20261229-002216",
+  "masterFile": "词影测试样本 · 1080P.mp4",
+  "coverFile": "cover.jpg",
+  "audioFile": "audio.m4a",
+  "audioBytes": 78180,
+  "portable": {
+    "label": "U盘通用版",
+    "file": "video-480p.mp4",
+    "width": 854,
+    "height": 480,
+    "fps": 30,
+    "sizeBytes": 297844
+  },
+  "audioMp3": {
+    "file": "audio.mp3",
+    "bytes": 97845
+  },
+  "variants": [
+    {
+      "id": "720p",
+      "label": "720P",
+      "tag": "流畅",
+      "file": "video-720p.mp4",
+      "width": 1280,
+      "height": 720,
+      "sizeBytes": 793816
+    },
+    {
+      "id": "480p",
+      "label": "480P",
+      "tag": "通用",
+      "file": "video-480p.mp4",
+      "width": 854,
+      "height": 480,
+      "sizeBytes": 297844
+    }
+  ],
+  "warnings": [],
+  "publicUrl": "",
+  "publish": null,
+  "shareUrl": "https://qing000-star.github.io/ciying-gallery/s/share-20261229-002216-da4219a5/",
+  "publicMode": true,
+  "permanent": true,
+  "publishedAt": "2026-12-28T16:22:19.989Z",
+  "publishPlatform": "github-pages"
+}
