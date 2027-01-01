@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#e7e3d1" />
+  <meta name="color-scheme" content="light" />
+  <meta name="description" content="群星 · 词影歌词影片 · 4:14" />
+  <meta property="og:title" content="人民警察之歌 · 词影放映室" />
+  <meta property="og:description" content="群星 · 词影歌词影片 · 4:14" />
+  <meta property="og:image" content="cover.jpg" />
+  <title>人民警察之歌 · 词影放映室</title>
+  <style>
+:root {
+  --paper:#e7e3d1; --paper-hi:#f5f0df; --ink:#10261f; --ink-2:#1b3a30; --muted:#5c7167;
+  --line:rgba(16,38,31,.18); --line-strong:rgba(16,38,31,.36); --red:#d54831; --red-deep:#b33320;
+  --cream:#f8f0dc; --cream-soft:#d4c9b1; --shadow:rgba(16,38,31,.16);
+  --serif:"Source Han Serif SC","Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans SC","Helvetica Neue",Arial,sans-serif;
+}
+*, *::before, *::after { box-sizing:border-box; }
+html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+body {
+  margin:0; min-height:100vh; isolation:isolate; color:var(--ink); font-family:var(--sans);
+  background:
+    radial-gradient(1000px 560px at 92% -8%, rgba(255,252,235,.85), rgba(255,252,235,0) 64%),
+    radial-gradient(900px 700px at -6% 108%, rgba(211,222,208,.7), rgba(211,222,208,0) 64%),
+    linear-gradient(118deg,#dfe5d5 0%,#e9e5d4 48%,#e5dfcc 100%);
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+body::before {
+  content:""; position:fixed; inset:0; z-index:-2; pointer-events:none; opacity:.22; mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+body::after {
+  content:"映"; position:fixed; right:-3vw; bottom:-16vh; z-index:-1; pointer-events:none; user-select:none;
+  font-family:var(--serif); font-weight:700; font-size:clamp(330px,42vw,760px); line-height:1; color:rgba(16,38,31,.042);
+}
+a { color:inherit; }
+button, input { font:inherit; }
+button { -webkit-tap-highlight-color:transparent; }
+::selection { background:rgba(213,72,49,.24); }
+:focus-visible { outline:2px solid var(--red); outline-offset:3px; }
+.skip { position:absolute; left:-999px; top:8px; z-index:20; background:var(--ink); color:var(--cream); padding:8px 12px; }
+.skip:focus { left:8px; }
+.top { width:100%; max-width:1320px; margin:0 auto; padding:26px 40px 0; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+.brand { display:inline-flex; align-items:center; gap:12px; text-decoration:none; }
+.brand-seal { width:34px; height:46px; background:var(--red); color:#fbf2dd; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px; font-family:var(--serif); font-weight:700; font-size:16px; line-height:1.05; box-shadow:3px 3px 0 rgba(16,38,31,.16); transform:rotate(-1.2deg); flex:none; }
+.brand-text { display:flex; flex-direction:column; gap:3px; }
+.brand-text b { font-family:var(--serif); font-size:17px; letter-spacing:.04em; font-weight:700; }
+.brand-text small { font-size:9px; letter-spacing:.20em; color:var(--muted); font-weight:700; }
+.top-meta { color:var(--muted); font-size:10px; letter-spacing:.18em; white-space:nowrap; font-weight:600; }
+main { display:block; }
+.hero { width:100%; max-width:1280px; margin:0 auto; padding:46px 40px 28px; display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:end; gap:32px; }
+.eyebrow { display:flex; align-items:center; gap:10px; margin:0 0 18px; color:var(--red); font-size:11px; line-height:1.5; font-weight:800; letter-spacing:.20em; }
+.eyebrow::before { content:""; width:31px; height:1.5px; background:currentColor; flex:none; }
+.hero h1 { margin:0; max-width:1030px; font-family:var(--serif); font-size:clamp(55px,8.7vw,118px); line-height:.98; letter-spacing:-.045em; font-weight:700; overflow-wrap:anywhere; text-wrap:balance; }
+.byline { display:flex; flex-wrap:wrap; align-items:center; gap:8px 13px; margin:20px 0 0; color:var(--muted); font-size:13px; line-height:1.65; }
+.byline b { color:var(--ink); font-weight:700; }
+.byline i { width:4px; height:4px; background:var(--red); flex:none; display:inline-block; transform:rotate(45deg); font-style:normal; }
+.hero-aside { margin:0 0 4px; padding:0 0 0 24px; border-left:1px solid var(--line-strong); color:var(--ink-2); font-family:var(--serif); font-size:21px; line-height:1.56; letter-spacing:.03em; white-space:nowrap; }
+.show { width:100%; max-width:1280px; margin:0 auto; padding:10px 40px 0; display:grid; grid-template-columns:minmax(0,1fr) minmax(235px,285px); gap:clamp(25px,3.2vw,44px); align-items:start; }
+.player-col { min-width:0; }
+.screen { position:relative; width:100%; aspect-ratio:16 / 9; overflow:hidden; background:#07150f; border:1px solid rgba(16,38,31,.48); box-shadow:13px 15px 0 rgba(16,38,31,.14); color:var(--cream); }
+.layers { position:absolute; inset:0; }
+.layer { position:absolute; inset:0; display:block; width:100%; height:100%; object-fit:contain; background:#07150f; opacity:0; pointer-events:none; transition:opacity .22s ease; z-index:0; }
+.layer.is-live { opacity:1; pointer-events:auto; z-index:1; }
+.switch-overlay { position:absolute; inset:0; z-index:4; display:flex; align-items:center; justify-content:center; gap:12px; background:rgba(5,17,12,.53); color:var(--cream); font-size:13px; letter-spacing:.04em; opacity:0; pointer-events:none; transition:opacity .16s ease; text-align:center; padding:16px; }
+.switch-overlay.is-on { opacity:1; }
+.spinner { width:18px; height:18px; border:2px solid rgba(248,240,220,.35); border-top-color:var(--cream); border-radius:50%; display:inline-block; animation:spin .8s linear infinite; flex:none; }
+@keyframes spin { to { transform:rotate(360deg); } }
+.under-player { padding-top:19px; }
+.q-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:6px 16px; margin-bottom:10px; }
+.q-label { color:var(--ink); font-size:11px; font-weight:800; letter-spacing:.22em; }
+.q-now { margin:0; color:var(--muted); font-size:11.5px; line-height:1.5; }
+.q-now strong { color:var(--red-deep); font-weight:800; }
+.q-buttons { display:grid; grid-template-columns:repeat(auto-fit,minmax(88px,1fr)); gap:8px; }
+.qbtn { appearance:none; -webkit-appearance:none; display:flex; flex-direction:column; align-items:flex-start; justify-content:center; gap:3px; min-height:57px; padding:9px 11px 8px; border:1px solid var(--line-strong); border-radius:2px; background:rgba(247,242,226,.42); color:var(--ink); text-align:left; cursor:pointer; transition:background .16s, color .16s, border-color .16s, transform .16s; }
+.qbtn:hover:not(:disabled) { background:rgba(246,240,223,.9); border-color:var(--ink); transform:translateY(-1px); }
+.qbtn.is-active { background:var(--ink); border-color:var(--ink); color:var(--cream); }
+.qbtn:disabled { opacity:.68; cursor:progress; }
+.qbtn .q-res { font-family:var(--serif); font-size:19px; line-height:1.1; font-weight:700; letter-spacing:.01em; }
+.qbtn .q-sub { color:var(--muted); font-size:9.5px; line-height:1.3; letter-spacing:.03em; white-space:nowrap; }
+.qbtn.is-active .q-sub { color:var(--cream-soft); }
+.switch-tip { display:flex; align-items:flex-start; gap:7px; margin:12px 0 0; color:var(--muted); font-size:11px; line-height:1.6; }
+.switch-tip b { color:var(--ink-2); font-weight:700; }
+.player-notice { margin:12px 0 0; padding:9px 11px; border-left:3px solid var(--red); background:rgba(213,72,49,.09); color:#8f2919; font-size:11.5px; line-height:1.65; }
+.side { min-width:0; border-left:1px solid var(--line); padding-left:22px; }
+.side-kicker { margin:5px 0 22px; color:var(--red); font-size:10px; line-height:1.5; font-weight:800; letter-spacing:.19em; }
+.side-block { padding:0 0 22px; }
+.side-block + .side-block { border-top:1px solid var(--line); padding-top:21px; }
+.side-block:last-child { border-bottom:1px solid var(--line); padding-bottom:22px; }
+.side-label { display:inline-block; margin:0 0 7px; padding:3px 6px 2px; border:1px solid var(--line-strong); color:var(--muted); font-size:9px; line-height:1.3; font-weight:800; letter-spacing:.16em; }
+.side h2 { margin:0 0 7px; font-family:var(--serif); font-size:25px; line-height:1.25; font-weight:700; letter-spacing:-.01em; }
+.side p { margin:0; color:var(--muted); font-size:11.5px; line-height:1.75; }
+.side .dl { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:12px; padding:11px 12px; border:1px solid var(--ink); color:var(--ink); text-decoration:none; font-size:12.5px; line-height:1.4; font-weight:700; transition:background .16s,color .16s,border-color .16s; }
+.side .dl:hover { background:var(--ink); color:var(--cream); }
+.side .dl--red { background:var(--red); border-color:var(--red); color:#fff8e8; }
+.side .dl--red:hover { background:var(--red-deep); border-color:var(--red-deep); }
+.dl-copy { display:flex; flex-direction:column; gap:2px; min-width:0; }
+.dl-copy small { font-size:9.5px; line-height:1.3; opacity:.75; font-weight:500; }
+.dl-arrow { font-size:18px; line-height:1; opacity:.9; }
+.side .dl.is-disabled { display:none; }
+.share-copy { margin-top:11px; }
+.share-url { display:flex; align-items:stretch; margin-top:10px; border:1px solid var(--line-strong); background:rgba(247,242,226,.45); }
+.share-url input { min-width:0; flex:1; width:100%; border:0; background:transparent; padding:9px 9px; color:var(--ink); font-size:10px; line-height:1.4; outline:none; }
+.share-url button { flex:none; border:0; border-left:1px solid var(--line-strong); background:transparent; color:var(--ink); padding:0 12px; font-size:10.5px; font-weight:700; cursor:pointer; white-space:nowrap; }
+.share-url button:hover { background:var(--ink); color:var(--cream); }
+.foot { width:100%; max-width:1280px; margin:38px auto 0; padding:20px 40px 36px; display:flex; justify-content:space-between; gap:14px 30px; border-top:1px solid var(--line-strong); color:var(--muted); font-size:10.5px; line-height:1.7; letter-spacing:.02em; }
+.foot span:last-child { text-align:right; }
+.foot b { color:var(--ink-2); font-weight:700; }
+@media (max-width:1000px) {
+  .hero-aside { display:none; }
+  .show { grid-template-columns:minmax(0,1fr) 245px; gap:25px; }
+  .side h2 { font-size:22px; }
+}
+@media (max-width:850px) {
+  .top { padding:19px 24px 0; }
+  .hero { padding:33px 24px 23px; }
+  .show { grid-template-columns:minmax(0,1fr); padding:4px 24px 0; gap:25px; }
+  .side { border-left:0; padding-left:0; border-top:1px solid var(--line); padding-top:21px; display:grid; grid-template-columns:1fr 1fr; column-gap:25px; }
+  .side-kicker { grid-column:1 / -1; margin:0 0 15px; }
+  .side-block { padding-bottom:22px !important; }
+  .side-block + .side-block { border-top:0 !important; padding-top:0 !important; }
+  .side-block:last-child { border-bottom:0 !important; grid-column:1 / -1; padding-bottom:0 !important; }
+  .foot { padding:19px 24px 31px; }
+}
+@media (max-width:620px) {
+  .top { padding:15px 16px 0; }
+  .top-meta { font-size:8.5px; letter-spacing:.10em; }
+  .brand-seal { width:28px; height:38px; font-size:13px; }
+  .brand-text b { font-size:15px; }
+  .brand-text small { font-size:7.5px; letter-spacing:.13em; }
+  .brand { gap:9px; }
+  .hero { padding:28px 16px 19px; }
+  .eyebrow { margin-bottom:14px; font-size:9.5px; letter-spacing:.12em; gap:7px; }
+  .eyebrow::before { width:20px; }
+  .hero h1 { font-size:clamp(46px,14vw,75px); letter-spacing:-.04em; }
+  .byline { margin-top:15px; font-size:11.5px; gap:6px 10px; }
+  .show { padding:2px 16px 0; gap:21px; }
+  .player-col { margin-left:-16px; margin-right:-16px; }
+  .screen { border-left:0; border-right:0; box-shadow:none; }
+  .under-player { padding:16px 16px 0; }
+  .q-head { margin-bottom:9px; }
+  .q-buttons { gap:6px; }
+  .qbtn { min-height:55px; padding:8px 8px 7px; }
+  .qbtn .q-res { font-size:17px; }
+  .qbtn .q-sub { font-size:8.5px; }
+  .switch-tip { font-size:10.5px; }
+  .side { display:block; padding-top:18px; }
+  .side-kicker { margin-bottom:15px; }
+  .side-block { padding-bottom:19px !important; }
+  .side-block + .side-block { border-top:1px solid var(--line) !important; padding-top:18px !important; }
+  .side-block:last-child { border-bottom:0 !important; }
+  .side .dl { padding:11px 12px; }
+  .foot { flex-direction:column; margin-top:26px; padding:17px 16px 29px; gap:6px; font-size:10px; }
+  .foot span:last-child { text-align:left; }
+}
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  *, *::before, *::after { animation-duration:.01ms !important; transition-duration:.01ms !important; }
+}
+</style>
+</head>
+<body>
+  <a class="skip" href="#vA">跳到影片</a>
+  <header class="top">
+    <a class="brand" href="#top" id="top" aria-label="词影放映室">
+      <span class="brand-seal" aria-hidden="true"><span>词</span><span>影</span></span>
+      <span class="brand-text"><b>词影放映室</b><small>CIYING SCREENING ROOM</small></span>
+    </a>
+    <span class="top-meta">FOLIA · 歌词影片 / 2027.01.01</span>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">一场放映 · 2027.01.01</p>
+        <h1>人民警察之歌</h1>
+        <p class="byline"><b>群星</b><i aria-hidden="true"></i><span>4:14</span><i aria-hidden="true"></i><span>静音后台录制</span></p>
+      </div>
+      <p class="hero-aside">把一首歌的此刻，<br />留在画面里。</p>
+    </section>
+    <section class="show" aria-label="影片与下载">
+      <div class="player-col">
+        <div class="screen" id="screen">
+          <div class="layers">
+            <video id="vA" class="layer" playsinline preload="metadata" poster="cover.jpg" aria-label="人民警察之歌  lyric video"></video>
+            <video id="vB" class="layer" playsinline preload="metadata" poster="cover.jpg" aria-label="人民警察之歌  lyric video"></video>
+          </div>
+          <div class="switch-overlay" id="switchOverlay" aria-hidden="true">
+            <span class="spinner" aria-hidden="true"></span><span id="switchText">正在切换画质…</span>
+          </div>
+        </div>
+        <div class="under-player">
+          <div class="q-head">
+            <span class="q-label">画质</span>
+            <p class="q-now" id="nowPlaying">正在载入影片…</p>
+          </div>
+          <div class="q-buttons" id="qButtons" role="group" aria-label="切换画质"><button type="button" class="qbtn" data-q="auto" aria-pressed="false"><span class="q-res">自动</span><span class="q-sub">永久版优先省流</span></button><button type="button" class="qbtn" data-q="480p" aria-pressed="false"><span class="q-res">480P</span><span class="q-sub">通用 · 33.1 MB</span></button></div>
+          <p class="switch-tip"><span aria-hidden="true">⇄</span><span><b>永久版自动先用 480P 省流。</b>也可以在下面点 720P；新画质会在线缓冲好再接过画面。</span></p>
+          <p class="player-notice" id="playerNotice" role="status" hidden></p>
+        </div>
+      </div>
+      <aside class="side">
+        <p class="side-kicker">这一刻，可以这样带走</p>
+        
+        <div class="side-block">
+          <span class="side-label">原声</span>
+          <h2>只听声音。</h2>
+          <p>从这支短片里单独取出的原声文件，5.9 MB，手机和电脑都能播放。</p>
+          <a class="dl" href="audio.m4a" download="audio.m4a">
+            <span class="dl-copy">保存原声<span><small>M4A · AAC 立体声</small></span></span><span class="dl-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+        
+        <div class="side-block">
+          <span class="side-label">U盘 / 随身听</span>
+          <h2>带走，不挑设备。</h2>
+          <p>普通、不加密的文件，拷到 U 盘、车机、电视或手机都能放。老设备优先选通用版。</p>
+          <a class="dl" href="video-480p.mp4" download="video-480p.mp4">
+            <span class="dl-copy">保存 U盘通用版<span><small>MP4 · 854×480 · H.264 Baseline · 33.1 MB</small></span></span><span class="dl-arrow" aria-hidden="true">↓</span>
+          </a>
+          <a class="dl" href="audio.mp3" download="audio.mp3">
+            <span class="dl-copy">保存 MP3 原声<span><small>MP3 · 192 kbps · 44.1 kHz 立体声 · 5.8 MB</small></span></span><span class="dl-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+        <div class="side-block">
+          <span class="side-label">画面</span>
+          <h2>保存这一档。</h2>
+          <p>想放进剪辑、相册或者发给别人，下载你现在选中的画质就好。</p>
+          <a class="dl dl--red" id="downloadVideo" href="#" download>
+            <span class="dl-copy"><span id="dlLabel">保存视频</span><small id="dlSub">MP4</small></span><span class="dl-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+        <div class="side-block">
+          <span class="side-label">分享</span>
+          <h2>把这一刻发出去。</h2>
+          
+        <div class="share-url">
+          <input id="shareUrl" type="text" readonly value="https://qing000-star.github.io/ciying-gallery/s/share-20270101-152932-abf5f4ac/" aria-label="放映页链接" />
+          <button id="copyBtn" type="button">复制链接</button>
+        </div>
+        <p class="share-copy">这是词影自动发布到 GitHub Pages 的永久放映页：关掉录制电脑后，手机或电脑在任何网络下打开这条链接也能看。视频、U盘通用版和原声都已经保存在这个链接里。</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+  <footer class="foot">
+    <span><b>词影 v2.2</b> · 由 Folia 录制 · 画面与声音都来自这一次播放。</span>
+    <span>1 档画质 · U盘通用版 · 原声 MP3 · GitHub Pages 永久托管</span>
+  </footer>
+  <noscript><p style="padding:20px 24px">请启用 JavaScript 来切换画质和播放影片；也可以直接打开文件夹里的视频文件。</p></noscript>
+  <script>
+  (() => {
+    'use strict';
+    const D = {"title":"人民警察之歌","artist":"群星","dateLabel":"2027.01.01","durationLabel":"4:14","variants":[{"id":"480p","label":"480P","tag":"通用","file":"video-480p.mp4","sizeLabel":"33.1 MB","width":854,"height":480,"url":"video-480p.mp4"}],"audio":{"url":"audio.m4a","file":"audio.m4a","sizeLabel":"5.9 MB"},"portable":{"url":"video-480p.mp4","file":"video-480p.mp4","sizeLabel":"33.1 MB"},"audioMp3":{"url":"audio.mp3","file":"audio.mp3","sizeLabel":"5.8 MB"},"cover":"cover.jpg","shareUrl":"https://qing000-star.github.io/ciying-gallery/s/share-20270101-152932-abf5f4ac/","publicMode":true};
+    const byId = Object.create(null);
+    D.variants.forEach((v) => { byId[v.id] = v; });
+    const layers = [document.getElementById('vA'), document.getElementById('vB')];
+    const qButtons = Array.from(document.querySelectorAll('[data-q]'));
+    const nowPlaying = document.getElementById('nowPlaying');
+    const overlay = document.getElementById('switchOverlay');
+    const switchText = document.getElementById('switchText');
+    const notice = document.getElementById('playerNotice');
+    const download = document.getElementById('downloadVideo');
+    const dlLabel = document.getElementById('dlLabel');
+    const dlSub = document.getElementById('dlSub');
+    let active = layers[0], idle = layers[1];
+    let activeId = null, isAuto = true, switching = false, noticeTimer = 0;
+
+    function autoPick() {
+      if (D.publicMode) {
+        if (byId['480p']) return '480p';
+        if (byId['720p']) return '720p';
+      }
+      if (byId['1080p']) {
+        if (window.innerWidth <= 780) return byId['720p'] ? '720p' : '1080p';
+        return '1080p';
+      }
+      if (byId['720p']) return '720p';
+      return D.variants.length ? D.variants[0].id : '';
+    }
+    function setNotice(text) {
+      clearTimeout(noticeTimer);
+      if (!text) { notice.hidden = true; notice.textContent = ''; return; }
+      notice.hidden = false; notice.textContent = text;
+      noticeTimer = setTimeout(() => { notice.hidden = true; }, 7000);
+    }
+    function setOverlay(show, text) {
+      if (text) switchText.textContent = text;
+      overlay.classList.toggle('is-on', !!show);
+      overlay.setAttribute('aria-hidden', show ? 'false' : 'true');
+    }
+    function setBusy(busy) {
+      qButtons.forEach((b) => { b.disabled = busy; });
+    }
+    function paintQualityState() {
+      const v = byId[activeId];
+      qButtons.forEach((b) => {
+        const on = b.dataset.q === 'auto' ? isAuto : (!isAuto && b.dataset.q === activeId);
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      if (!v) { nowPlaying.textContent = '没有可播放的画质'; return; }
+      nowPlaying.innerHTML = '正在放映 · <strong>' + (isAuto ? '自动 · ' : '') + escapeHtml(v.label + (v.tag ? ' ' + v.tag : '')) + '</strong>';
+      if (download) {
+        download.href = v.url;
+        download.setAttribute('download', v.file);
+        dlLabel.textContent = '保存 ' + v.label + ' 视频';
+        dlSub.textContent = 'MP4' + (v.width ? ' · ' + v.width + '×' + v.height : '');
+      }
+    }
+    function escapeHtml(s) {
+      return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+    function waitMetadata(v) {
+      return new Promise((resolve, reject) => {
+        let settled = false;
+        const cleanup = () => {
+          v.removeEventListener('loadedmetadata', ok);
+          v.removeEventListener('error', fail);
+          clearTimeout(timer);
+        };
+        const finish = (fn, value) => { if (settled) return; settled = true; cleanup(); fn(value); };
+        const ok = () => finish(resolve);
+        const fail = () => finish(reject, new Error('视频加载失败'));
+        const timer = setTimeout(() => finish(reject, new Error('视频加载超时')), 16000);
+        v.addEventListener('loadedmetadata', ok);
+        v.addEventListener('error', fail);
+        v.poster = D.cover || '';
+        v.src = v.dataset.nextUrl || '';
+        v.load();
+      });
+    }
+    function seekTo(v, seconds, timeout) {
+      const desired = Math.max(0, Math.min(Number(seconds) || 0, Math.max(0, (Number(v.duration) || 0) - 0.06)));
+      return new Promise((resolve, reject) => {
+        const start = Date.now();
+        let settled = false;
+        const done = (ok) => {
+          if (settled) return; settled = true;
+          if (ok) resolve(); else reject(new Error('跳转播放位置超时'));
+        };
+        try { v.currentTime = desired; } catch (err) { done(false); return; }
+        const poll = () => {
+          if (settled) return;
+          if (!v.seeking && Math.abs(v.currentTime - desired) < 0.42) { done(true); return; }
+          if (Date.now() - start > (timeout || 8000)) { done(false); return; }
+          setTimeout(poll, 35);
+        };
+        setTimeout(poll, 25);
+      });
+    }
+    function waitCanPlay(v, timeout) {
+      const start = Date.now();
+      return new Promise((resolve, reject) => {
+        const poll = () => {
+          if (v.readyState >= 2) resolve();
+          else if (Date.now() - start > (timeout || 8000)) reject(new Error('画面还没准备好'));
+          else setTimeout(poll, 45);
+        };
+        poll();
+      });
+    }
+    function swapLayers(next) {
+      const old = active;
+      try { old.pause(); } catch (err) {}
+      old.muted = false;
+      old.classList.remove('is-live');
+      old.removeAttribute('controls');
+      next.classList.add('is-live');
+      next.setAttribute('controls', '');
+      active = next;
+      idle = old;
+    }
+    async function loadInto(v, variant) {
+      v.dataset.nextUrl = variant.url;
+      await waitMetadata(v);
+    }
+    async function switchQuality(nextId, autoFlag) {
+      const targetVar = byId[nextId];
+      if (!targetVar || switching || !D.variants.length) return;
+      if (nextId === activeId) { isAuto = !!autoFlag; paintQualityState(); return; }
+      switching = true;
+      setBusy(true);
+      const wasPlaying = active && !active.paused && !active.ended;
+      setOverlay(true, '正在切到 ' + targetVar.label + (targetVar.tag ? ' · ' + targetVar.tag : '') + '…');
+      let startedNew = false;
+      let mutedOld = false;
+      try {
+        const v = idle;
+        v.playbackRate = active.playbackRate || 1;
+        v.volume = active.volume;
+        await loadInto(v, targetVar);
+        await seekTo(v, active.currentTime, 7000);
+        if (wasPlaying) {
+          // 重新对齐到最后一瞬；此时旧画面仍在播放，用户不会看到空窗。
+          await seekTo(v, active.currentTime, 5000);
+          await waitCanPlay(v, 8000);
+          v.muted = false;
+          active.muted = true;
+          mutedOld = true;
+          await v.play();
+          startedNew = true;
+          // 新画面已经开始接上，再收掉旧画面。短暂交叉的几毫秒用静音避免重声。
+          swapLayers(v);
+          activeId = nextId;
+        } else {
+          swapLayers(v);
+          activeId = nextId;
+        }
+        isAuto = !!autoFlag;
+        paintQualityState();
+        setNotice('');
+      } catch (err) {
+        try { idle.pause(); } catch (e1) {}
+        if (mutedOld) active.muted = false;
+        if (startedNew && wasPlaying) { try { await active.play(); } catch (e2) {} }
+        setNotice('这次没有切到 ' + targetVar.label + '，已经留在当前画质。可以再点一次试试。');
+        paintQualityState();
+      } finally {
+        switching = false;
+        setBusy(false);
+        setOverlay(false);
+      }
+    }
+
+    qButtons.forEach((b) => b.addEventListener('click', () => {
+      const q = b.dataset.q;
+      if (q === 'auto') {
+        const pick = autoPick();
+        if (pick === activeId) { isAuto = true; paintQualityState(); return; }
+        switchQuality(pick, true);
+      } else {
+        switchQuality(q, false);
+      }
+    }));
+
+    const initialId = D.variants.length ? autoPick() : '';
+    if (!initialId) {
+      nowPlaying.textContent = '暂时没有可播放的影片';
+      setNotice('没有找到可用的画质文件。');
+    } else {
+      activeId = initialId;
+      const v = byId[initialId];
+      active.dataset.nextUrl = v.url;
+      active.poster = D.cover || '';
+      active.src = v.url;
+      active.classList.add('is-live');
+      active.setAttribute('controls', '');
+      active.load();
+      paintQualityState();
+      active.addEventListener('error', () => setNotice('影片没有加载出来。可以刷新页面，或试试别的画质。'));
+    }
+
+    // 自动档会随屏幕宽度调整（手机竖屏用 720P，电脑用 1080P）；手动选了就不抢方向盘。
+    let resizeTimer = 0;
+    window.addEventListener('resize', () => {
+      if (!isAuto || switching) return;
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        if (!isAuto || switching) return;
+        const pick = autoPick();
+        if (pick && pick !== activeId) switchQuality(pick, true);
+      }, 260);
+    });
+
+    const copyBtn = document.getElementById('copyBtn');
+    if (copyBtn) copyBtn.addEventListener('click', async () => {
+      const input = document.getElementById('shareUrl');
+      if (!input) return;
+      let copied = false;
+      try { await navigator.clipboard.writeText(input.value); copied = true; } catch (err) {}
+      if (!copied) {
+        try { input.focus(); input.select(); copied = document.execCommand('copy'); } catch (err) {}
+      }
+      const old = copyBtn.textContent;
+      copyBtn.textContent = copied ? '已复制' : '请长按复制';
+      setTimeout(() => { copyBtn.textContent = old; }, 1500);
+    });
+  })();
+  </script>
+</body>
+</html>

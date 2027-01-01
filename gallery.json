@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T16:30:23.205Z",
+  "updatedAt": "2027-01-01T07:33:24.046Z",
   "entries": [
+    {
+      "id": "share-20270101-152932-abf5f4ac",
+      "title": "人民警察之歌",
+      "artist": "群星",
+      "durationSec": 254.16,
+      "durationLabel": "4:14",
+      "dateLabel": "2027.01.01",
+      "addedAt": "2027-01-01T07:33:24.046Z",
+      "createdAt": "2027-01-01T07:29:32.304Z",
+      "page": "s/share-20270101-152932-abf5f4ac/",
+      "cover": "s/share-20270101-152932-abf5f4ac/cover.jpg"
+    },
     {
       "id": "share-20261229-002730-3229d052",
       "title": "小星星",

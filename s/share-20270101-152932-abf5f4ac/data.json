@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "id": "share-20270101-152932-abf5f4ac",
+  "title": "人民警察之歌",
+  "artist": "群星",
+  "durationSec": 254.16,
+  "silent": true,
+  "dateLabel": "2027.01.01",
+  "createdAt": "2027-01-01T07:29:32.304Z",
+  "folderName": "人民警察之歌 · 歌词 MV 20270101-152512",
+  "masterFile": "人民警察之歌 · 1080P.mp4",
+  "coverFile": "cover.jpg",
+  "audioFile": "audio.m4a",
+  "audioBytes": 6154157,
+  "portable": {
+    "label": "U盘通用版",
+    "file": "video-480p.mp4",
+    "width": 854,
+    "height": 480,
+    "fps": 30,
+    "sizeBytes": 34674860
+  },
+  "audioMp3": {
+    "file": "audio.mp3",
+    "bytes": 6100784
+  },
+  "variants": [
+    {
+      "id": "480p",
+      "label": "480P",
+      "tag": "通用",
+      "file": "video-480p.mp4",
+      "width": 854,
+      "height": 480,
+      "sizeBytes": 34674860
+    }
+  ],
+  "warnings": [],
+  "publicUrl": "",
+  "publish": null,
+  "shareUrl": "https://qing000-star.github.io/ciying-gallery/s/share-20270101-152932-abf5f4ac/",
+  "publicMode": true,
+  "permanent": true,
+  "publishedAt": "2027-01-01T07:33:24.046Z",
+  "publishPlatform": "github-pages"
+}
